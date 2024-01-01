@@ -5,5 +5,5 @@ Welcome to the map-plan wiki!
 
 
 ## Business Rule
-- [User] 
+- [User](https://github.com/zooo-code/map-plan/wiki/User)
 - 
