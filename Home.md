@@ -6,4 +6,4 @@ Welcome to the map-plan wiki!
 
 ## Business Rule
 - [User](https://github.com/zooo-code/map-plan/wiki/User)
-- 
+- [Partner](https://github.com/zooo-code/map-plan/wiki/User)
