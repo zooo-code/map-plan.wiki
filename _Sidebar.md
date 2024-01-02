@@ -1,1 +1,0 @@
-[Plan](https://github.com/zooo-code/map-plan/wiki/Plan)
